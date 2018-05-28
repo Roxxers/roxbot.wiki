@@ -1,3 +1,5 @@
+**WARNING** It is not recommended to use any release before v2.0.0. All previous versions are logged and released as pre-releases and are only here as a historical record for myself. All post-v2.0.0 releases are finished products that are stable.
+
 ## v2.0.0
 #### Stuff Here about big changes and release
 - UX Changes, settings menu
