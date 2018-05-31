@@ -1,13 +1,15 @@
 **WARNING** It is not recommended to use any release before v2.0.0. All previous versions are logged and released as pre-releases and are only here as a historical record for myself. All post-v2.0.0 releases are finished products that are stable.
 
 ## v2.0.0
-#### Stuff Here about big changes and release
+### Stuff Here about big changes and release
 - UX Changes, settings menu
 - More better open source stuff - pls pr me
 - easy setup and get that wiki going
 
+### Regular Updates
 #### New Features
 - Image cog **description here**
+- New `Z̹̹̀A̹̙̹L̢̹̹Ģ̹̹O̹̹ͨ` command
 
 #### Bug Fixes
 - Roll command fixed by Terra
