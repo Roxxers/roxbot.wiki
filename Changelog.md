@@ -12,6 +12,9 @@
 #### Bug Fixes
 - Roll command fixed by Terra
 
+#### Misc Changes
+- Logging outputs for `aesthetics` and the new command `zaglo` have been changed so that their outputs no longer store what argument was given to the bot. This is to comply with the GDPR and to avoid possibly storing personal information in a channel where the user cannot see and request it's deletion. Instead this has been replaced with the ID of the output message. This should still make the output identifiable for administators.
+
 ## v1.7.1
 #### New Features
 - `warn purge` added to clear warn list of banned users.
