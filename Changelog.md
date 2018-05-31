@@ -9,6 +9,7 @@
 ### Regular Updates
 #### New Features
 - Image cog **description here**
+- xkcd command. Can grab a random xkcd, or one with a specified id or title. Or even the latest one.
 - New `Z̹̹̀A̹̙̹L̢̹̹Ģ̹̹O̹̹ͨ` command
 
 #### Bug Fixes
